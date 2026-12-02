@@ -1,0 +1,23 @@
+@import "{{ site.theme }}";
+
+body {
+  background-color: #FFF5F8;
+  color: #29232B;
+    font-family: Arial, sans-serif;
+}
+h1, h2, h3 {
+  color: #803B60; 
+}
+a {
+  color: #D45D91;
+}
+table {
+  background-color: white;
+  border-radius: 12px;
+}
+th {
+  background-color: #F5D5E3;
+}
+td, th {
+  padding: 14px;
+}
