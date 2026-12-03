@@ -1,7 +1,7 @@
 
-# Financial Mathematics I: my study portfolio
+# Financial Mathematics I: study portfolio
 
-Amara Rah, Queen Mary University of London, 2026–27.
+Amara Rah, Queen Mary University of London, 2024–27.
 
 My notes, worked examples, solved exercises and Excel models for the
 module MTH6154 Financial Mathematics I.
