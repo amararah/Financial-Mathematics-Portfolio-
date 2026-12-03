@@ -12,6 +12,7 @@ module MTH6154 Financial Mathematics I.
   <h3>Interest Rates</h3>
   <p>Compounding and effective rates.</p>
   <a href="lessons/01-InterestRates.html">View lesson</a>
+  <a href="spreadsheets/01-InterestRates.xlsx" download>Download Excel</a>
 </div>
 <div class="project-card">
     <p class="week-label">WEEK 02</p>
