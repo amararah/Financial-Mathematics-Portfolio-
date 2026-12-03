@@ -30,7 +30,7 @@ $$
 r_{\text{eff}} = \left(1+\frac{r}{n}\right)^n-1
 $$
 
-There is also continuosly compounding interest when the times the frequency is compounded approaches infinity.
+There is also continuosly compounding interest when the number of times the frequency is compounded approaches infinity.
 
 $$
 A = Pe^{rt}
