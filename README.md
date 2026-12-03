@@ -19,6 +19,12 @@ module MTH6154 Financial Mathematics I.
     <p>Discounting and cash flow valuation.</p>
     <a href="lessons/02-PresentValue.html">View lesson</a>
  </div>
+ <div class="project-card">
+    <p class="week-label">WEEK 03</p>
+    <h3>Immunisation</h3>
+    <p>Duration, convexity and Interest rate risk.</p>
+    <a href="lessons/03-Immunisation.html">View lesson</a>
+ </div>
 </div>
 
 
