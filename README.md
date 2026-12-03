@@ -6,7 +6,8 @@ Amara Rah, Queen Mary University of London, 2026–27.
 My notes, worked examples, solved exercises and Excel models for the
 module MTH6154 Financial Mathematics I.
 
-<div class="project-card">
+<div class="project-grid">
+ <div class="project-card">
   <p class="week-label">WEEK 01</p>
   <h3>Interest Rates</h3>
   <p>Compounding and effective rates.</p>
@@ -17,7 +18,7 @@ module MTH6154 Financial Mathematics I.
     <h3>Present Value</h3>
     <p>Discounting and cash flow valuation.</p>
     <a href="lessons/02-PresentValue.html">View lesson</a>
-</div>
+ </div>
 </div>
 
 
