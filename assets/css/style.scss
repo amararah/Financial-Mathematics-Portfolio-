@@ -47,11 +47,11 @@ td, th {
 }
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2,1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
-.project-grid . project-card { 
+.project-grid .project-card { 
   margin: 0;
 }
 @media (max-width: 600px){
