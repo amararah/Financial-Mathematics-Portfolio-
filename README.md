@@ -1,9 +1,3 @@
-<div class="project-card">
-  <p class="week-label">WEEK 01</p>
-  <h3>Interest Rates</h3>
-  <p>Compounding and effective rates.</p>
-  <a href="lessons/01-InterestRates.html">View lesson</a>
-</div>
 
 # Financial Mathematics I: my study portfolio
 
@@ -11,6 +5,13 @@ Amara Rah, Queen Mary University of London, 2026–27.
 
 My notes, worked examples, solved exercises and Excel models for the
 module MTH6154 Financial Mathematics I.
+
+<div class="project-card">
+  <p class="week-label">WEEK 01</p>
+  <h3>Interest Rates</h3>
+  <p>Compounding and effective rates.</p>
+  <a href="lessons/01-InterestRates.html">View lesson</a>
+</div>
 
 | Week | Lesson | Notes | Spreadsheet |
 |---|---|---|---|
