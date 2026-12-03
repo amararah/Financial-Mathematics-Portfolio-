@@ -23,3 +23,25 @@ th {
 td, th {
   padding: 14px;
 }
+.project-card {
+  background-color: white;
+  border: 1px solid #F5D5E3;
+  border-radius: 20px;
+  padding:25px;
+  margin 20px 0;
+  box-shadow: 0 4px 15px rgba(128, 59, 96, 0.08);
+}
+.week-label {
+  color: #D45D91;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+.project-card a {
+  display: inline-block;
+  background-color: #F5D5E3;
+  color: #803B60;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+}
