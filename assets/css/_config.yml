@@ -1,1 +1,16 @@
+body, .markdown-body {
+background-color: #FFF5F8 !important;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3 {
+color: #803B60 !important;
+}
+.markdown-body a { 
+color: #D45D91 !important;
+}
+
+.markdown-body table th {
+background-color: #F5DE5E3 !important;
 
