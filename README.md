@@ -1,5 +1,5 @@
 <div class="project-card">
-<p class="week-label">WEEK 01</p>
+ <p class="week-label">WEEK 01</p>
 <h3>Interest Rates</h3>
 <p>Compounding and Effective rates.</p>
 <a href="lessons/01-InterestRates.html">View lesson</a>
