@@ -45,3 +45,17 @@ td, th {
   border-radius: 8px;
   text-decoration: none;
 }
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 20px;
+}
+
+.project-grid . project-card { 
+  margin: 0;
+}
+@media (max-width: 600px){
+  .project-grid{
+    grid-template-columns: 1fr;
+  }
+}
