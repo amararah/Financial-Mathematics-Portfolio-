@@ -19,30 +19,35 @@ module MTH6154 Financial Mathematics I.
     <h3>Present Value</h3>
     <p>Discounting and cash flow valuation.</p>
     <a href="lessons/02-PresentValue.html">View lesson</a>
+ <a href="spreadsheets/02-Presentvalue.xlsx" download>Download Excel</a>
  </div>
  <div class="project-card">
     <p class="week-label">WEEK 03</p>
     <h3>Immunisation</h3>
     <p>Duration, convexity and Interest rate risk.</p>
     <a href="lessons/03-Immunisation.html">View lesson</a>
+  <a href="spreadsheets/03-Immunisatoion.xlsx" download>Download Excel</a>
  </div>
  <div class="project-card">
     <p class="week-label">WEEK 04</p>
     <h3>Bonds</h3>
     <p>Bond pricing, yields and valuation.</p>
     <a href="lessons/04-Bonds.html">View lesson</a>
+  <a href="spreadsheets/04-bonds.xlsx" download>Download Excel</a>
  </div>
  <div class="project-card">
     <p class="week-label">WEEK 05</p>
     <h3>Stochastic Interest Rates</h3>
     <p>Random interest rates and financial modelling.</p>
     <a href="lessons/05-StochasticIR.html">View lesson</a>
+  <a href="spreadsheets/05-StochasticIR.xlsx" download>Download Excel</a>
  </div>
  <div class="project-card">
     <p class="week-label">WEEK 06</p>
     <h3>Equities and Derivatives</h3>
     <p>Equity valuation and derivative securities.</p>
     <a href="lessons/06-Equitiesandderivatives.html">View lesson</a>
+  <a href="spreadsheets/06-equitiesandderivatives.xlsx" download>Download Excel</a>
  </div>
 </div>
 
