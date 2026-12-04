@@ -38,6 +38,50 @@ $$
 A = Pe^{rt}
 $$
 
+Nominal interest is the advertised/quoted annual rate whereas effective rate is what you actually earn/pay over a year. Effective interest rate can be influenced by how often the interest compounds resulting in a different expected total.
+
+$$
+r_{\text{eff}}=\left(1+\frac{r}{n}\right)^n-1
+$$
+
+$$
+r_{\text{eff}}=e^r-1
+$$
+
+Inflation reduces the real value of your savings as interest rates may not always scale with inflation, this may reduce purchasing power.
+
+Nominal interest rate is interest rates before inflation is taken into account and real interest rate is after inflation.
+
+$$
+r_{\text{real}}\approx r-i
+$$
+
+A variable interest rate means the interest rate is not constant over a period of time. So $r$ is not represented as a constant, but instead as a function of time $r(t)$. This helps financial models be more realistic as it takes into account that interest rates fluctuate.
+
+$$
+P(t)=Pe^{\int_0^t r(s)\,ds}
+$$
+
+The yield curve is the average value of $r(t)$ between time 0 and time $t$. Investors prefer higher yield when lending money as it means it can compensate uncertainty. They can account for inflation when lending.
+
+$$
+\bar{r}(t)=\frac{1}{t}\int_0^t r(s)\,ds
+$$
+
+### Notation Reference
+
+| Symbol | Meaning |
+|---|---|
+| $P$ | Initial principal |
+| $r$ | Nominal interest rate |
+| $n$ | Compounding frequency |
+| $t$ | Time in years |
+| $r_{\text{eff}}$ | Effective interest rate |
+| $i$ | Inflation rate |
+| $r_{\text{real}}$ | Real interest rate |
+| $r(t)$ | Instantaneous interest rate |
+| $\bar{r}(t)$ | Yield curve |
+
 ## My example
 
 A situation you made up (your own numbers, not the ones in the lecture
