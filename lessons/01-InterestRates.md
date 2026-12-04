@@ -53,32 +53,43 @@ Inflation reduces the real value of your savings as interest rates may not alway
 Nominal interest rate is interest rates before inflation is taken into account and real interest rate is after inflation.
 
 $$
-r_{\text{real}}\approx r-i
+r_{\text{ia}}=\frac{r-r_{\text{inf}}}{1+r_{\text{inf}}}
+$$
+
+For compounding interest:
+
+$$
+r_{\text{ia}}=\frac{r_{\text{eff}}-r_{\text{inf}}}{1+r_{\text{inf}}}
+$$
+
+$$
+r_{\text{ia}}\approx r_{\text{eff}}-r_{\text{inf}}
 $$
 
 A variable interest rate means the interest rate is not constant over a period of time. So $r$ is not represented as a constant, but instead as a function of time $r(t)$. This helps financial models be more realistic as it takes into account that interest rates fluctuate.
 
 $$
-P(t)=Pe^{\int_0^t r(s)\,ds}
+P(t)=P(0)\exp\left(\int_0^t r(u)\,du\right)
 $$
 
 The yield curve is the average value of $r(t)$ between time 0 and time $t$. Investors prefer higher yield when lending money as it means it can compensate uncertainty. They can account for inflation when lending.
 
 $$
-\bar{r}(t)=\frac{1}{t}\int_0^t r(s)\,ds
+\bar{r}(t)=\frac{1}{t}\int_0^t r(u)\,du
 $$
-
-### Notation Reference
 
 | Symbol | Meaning |
 |---|---|
 | $P$ | Initial principal |
 | $r$ | Nominal interest rate |
-| $n$ | Compounding frequency |
-| $t$ | Time in years |
+| $n$ | Compounding frequency per year |
+| $T$ | Investment duration in years |
+| $t$ | Time |
 | $r_{\text{eff}}$ | Effective interest rate |
-| $i$ | Inflation rate |
-| $r_{\text{real}}$ | Real interest rate |
+| $r_{\text{inf}}$ | Inflation rate |
+| $r_{\text{ia}}$ | Inflation-adjusted interest rate |
+| $P(0)$ | Initial deposit |
+| $P(t)$ | Accumulated amount at time $t$ |
 | $r(t)$ | Instantaneous interest rate |
 | $\bar{r}(t)$ | Yield curve |
 
