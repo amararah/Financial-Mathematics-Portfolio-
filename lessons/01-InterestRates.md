@@ -115,7 +115,14 @@ Here is my worked example:
 
 ### Exercise 2 from Exercise Sheet 1
 
-Assume the inflation rate is 2%. For what values of the interest rate is the approximation $r_{\text{real}} \approx r-i$ good to the second digit in percentage terms? I.e. $|r_{\text{real}}-(r-i)| < 0.01\% = 0.0001$.
+### Exercise 2 from Exercise Sheet 1
+
+Assume the inflation rate is 2%. For what values of the interest rate is the approximation $r_{\text{real}} \approx r-i$ good to the second digit in percentage terms? I.e.
+
+$$
+\left\lvert r_{\text{real}}-(r-i)\right\rvert < 0.01\% = 0.0001
+$$
+
 
 
 
