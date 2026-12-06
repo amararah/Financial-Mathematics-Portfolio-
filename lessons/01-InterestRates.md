@@ -93,10 +93,23 @@ $$
 | $r(t)$ | Instantaneous interest rate |
 | $\bar{r}(t)$ | Yield curve |
 
-## My example
+### Continuous Compounding and Inflation Example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+- Initial Principal $P$: £24,000
+- Nominal Interest rate $r$: 3%
+- Investment duration $t$: 40 years
+- Annual inflation rate $r_{inf}$: 2.5%
+
+**a)** What is the accumulated value of the principal sum after 40 years of continuous compounding interest.
+
+**b)** What is the effective annual interest rate under continuous compounding?
+
+**c)** What is the inflation adjusted interest rate, given inflation of 2.5%?
+
+Here is my worked example: 
+![Worked example - Part 1](https://github.com/amararah/Financial-Mathematics-Portfolio-/blob/main/images/Week%201%20example%20-1.jpg)
+
+![Worked example - Part 2](https://github.com/amararah/Financial-Mathematics-Portfolio-/blob/main/images/Week%201%20example%20-2.jpg)
 
 ## Solved exercises
 
