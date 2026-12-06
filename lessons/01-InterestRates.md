@@ -107,9 +107,9 @@ $$
 **c)** What is the inflation adjusted interest rate, given inflation of 2.5%?
 
 Here is my worked example: 
-![Worked example - Part 1](https://github.com/amararah/Financial-Mathematics-Portfolio-/blob/main/images/Week%201%20example%20-1.jpg)
+![Worked example - Part 1](../images/week1-example-1.png)
 
-![Worked example - Part 2](https://github.com/amararah/Financial-Mathematics-Portfolio-/blob/main/images/Week%201%20example%20-2.jpg)
+![Worked example - Part 2](../images/week1-example-2.png)
 
 ## Solved exercises
 
