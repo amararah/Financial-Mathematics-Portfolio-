@@ -112,8 +112,28 @@ Here is my worked example:
 ![Worked example - Part 2](../images/week1-example-2.png)
 
 ## Solved exercises
+### Exercise 1 from Exercise Sheet 1
 
-### Exercise 2 from Exercise Sheet 1
+Suppose you put £700 in a bank account with nominal interest rate 3%.
+
+**(a)** How much money will be in the bank account three years from now if the interest is:
+
+- (i) Compounded annually?
+- (ii) Compounded monthly?
+- (iii) Compounded semi-annually?
+- (iv) Compounded continuously?
+
+**(b)** Find the effective interest rates $r_{\text{eff}}$ for each case (i)–(iv) from part (a).
+
+**(c)** Suppose the inflation rate is $r_{\text{inf}} = 2\%$. Calculate the ‘inflation adjusted interest rate’ for each case (i)–(iv) from part (a).
+
+**(d)** Suppose interest is compounded semi-annually. How long will it take for the bank balance to grow to £1,000?
+
+![Exercise 1 - Page 1](../images/Week%201%20Tutorial-q1p1.png)
+
+![Exercise 1 - Page 2](../images/Week%201%20Tutorial-q1p2.png)
+
+![Exercise 1 - Page 3](../images/Week%201%20Tutorial-q1p3.png)
 
 ### Exercise 2 from Exercise Sheet 1
 
@@ -123,8 +143,9 @@ $$
 \left\lvert r_{\text{real}}-(r-i)\right\rvert < 0.01\% = 0.0001
 $$
 
+![Exercise 2 - Page 1](../images/Week%201%20Tutorial%20question%202p1.png)
 
-
+![Exercise 2 - Page 2](../images/Week%201%20Tutorial%20question%202.png)
 
 ## Spreadsheet
 
