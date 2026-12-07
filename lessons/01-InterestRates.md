@@ -149,5 +149,8 @@ $$
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+## Spreadsheet
+
+[Download my Investment Growth Model](../spreadsheets/01-InterestRates.xlsx)
+
+The spreadsheet is a follow up of my own example, it shows the marginal differences in compound interest. It calculates how much your final balance after after a number of times compounding,the effective rate and the inflation balance rate. The chart shows the value of the investments. Its a very small difference but important for individuals who want to make smart investment decisions. This is my first spreadsheet so I basically learned everything from scratch including naming cells and writing formulas.
