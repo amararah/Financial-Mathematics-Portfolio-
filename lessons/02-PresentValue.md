@@ -32,6 +32,7 @@ When Interest Rates increase Present Value decreases as they have an negative re
 
 ### Perpetuities
 
+A perpetuity is a cash flow stream that pays a fixed amount at the end of every time period indefinitely, theres no proper end.
 
 $$
 PV=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i}=\frac{a}{r}
