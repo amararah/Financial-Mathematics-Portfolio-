@@ -18,7 +18,7 @@ module MTH6154 Financial Mathematics I.
     <p class="week-label">WEEK 02</p>
     <h3>Present Value</h3>
     <p>Discounting and cash flow valuation.</p>
-    <a href="lessons/02-PresentValue.html">View lesson</a>
+   <a href="lessons/02-PresentValue.html">View lesson</a>
  <a href="spreadsheets/02-Presentvalue.xlsx" download>Download Excel</a>
  </div>
  <div class="project-card">
