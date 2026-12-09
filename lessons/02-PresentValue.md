@@ -164,10 +164,7 @@ $$
 | $P_{\text{final}}-P$ | Profit on the investment |
 | $r=R/T$ | Annualised rate of return |
 | $r=(1+R)^{1/T}-1$ | Equivalent effective interest rate |
-| $f(r)$ | Function used to calculate the internal rate of return |
 | $r$ satisfying $f(r)=0$ | Internal rate of return (IRR) |
-| $\sum$ | Summation |
-| $\infty$ | Infinity |
 
 ## My Worked Example
 
