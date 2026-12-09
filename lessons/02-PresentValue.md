@@ -179,6 +179,13 @@ c) Calculate the annualised rate of return.
 d) Calculate the internal rate of return (IRR).
 
 e) Determine whether Nami should proceed with the investment, justifying your answer.
+### Investing in the Going Merry
+
+![Worked Example - Page 1](../images/week2-worked-example-1.png)
+
+![Worked Example - Page 2](../images/week2-worked-example-2.png)
+
+![Worked Example - Page 3](../images/week2-worked-example-3.png)
 
 ## Solved Exercises
 
