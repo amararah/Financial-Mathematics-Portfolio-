@@ -4,6 +4,139 @@ title: "Week 2 – Present Value"
 
 # Week 2 – Present Value
 
+### Cash-flow Streams
+
+Cash-flow Stream is a sequence of payments which are specified by their amount and transaction time.
+
+$$
+\mathbf{a}=(a_1,a_2,\ldots,a_n)
+$$
+
+### Present Value
+
+Present Value is the money or payments someone expects to recieve in the future but in the value of todays money.
+
+**Present value of a single payment:**
+
+$$
+PV(V)=\frac{V}{(1+r)^t}
+$$
+
+**Present value of a cash-flow stream:**
+
+$$
+PV(\mathbf{a})=\sum_{i=1}^{n}\frac{a_i}{(1+r)^i}
+$$
+
+When Interest Rates increase Present Value decreases as they have an negative relationship. Its scaled by the time until payment. For example if the time until payment increases the present value will decrease.
+
+### Perpetuities
+
+
+$$
+PV=\sum_{i=1}^{\infty}\frac{a}{(1+r)^i}=\frac{a}{r}
+$$
+
+### Discount Factors
+
+The Discount Factor is the present value of a payment of 1 unit of cash in T units of time.
+
+**Annual compounding:**
+
+$$
+D(T)=\frac{1}{(1+r)^T}
+$$
+
+**Compounding n times per year:**
+
+$$
+D(T)=\left(1+\frac{r}{n}\right)^{-nT}
+$$
+
+**Continuous compounding:**
+
+$$
+D(T)=e^{-rT}
+$$
+
+**Variable interest rates:**
+
+$$
+D(T)=e^{-\bar{r}(T)T}
+$$
+
+**Present value using discount factors:**
+
+$$
+PV=\sum_{i=1}^{n}D(t_i)a_i
+$$
+
+### Balancing Present Values
+
+Balancing present value is when the present value of assets and liabilities are equal. This is so that assets cover future liabilites.
+
+$$
+PV(\text{Assets})=PV(\text{Liabilities})
+$$
+
+### Return, Profit and Rate of Return
+
+Return is the total money recieved from investment, including interest.
+
+$$
+\text{Return}=P_{\text{final}}
+$$
+
+Profit is the money recieved from a transaction after cost is taken away.
+
+$$
+\text{Profit}=P_{\text{final}}-P
+$$
+
+The rate of return is the fraction of profit gained from the initial investment.
+
+$$
+R=\frac{P_{\text{final}}-P}{P}
+$$
+
+### Annualised Rate of Return
+
+Annualised rate of return is the average rate of return within an investment period.
+
+$$
+r=\frac{R}{T}
+$$
+
+### Equivalent Effective Interest Rate
+
+The equivalent effective interest rate is the constant annual compound interest rate that produces the same overall return on an investment.
+
+$$
+P(1+r)^T=P_{\text{final}}
+$$
+
+$$
+r=(1+R)^{1/T}-1
+$$
+
+$$
+r=\left(\frac{P_{\text{final}}}{P}\right)^{1/T}-1
+$$
+
+The equivalent rate takes into account compounding interest whereas annualised rate of returns divides the total rate of return by the years.
+
+### Internal Rate of Return (IRR)
+
+The IRR is a measure of the annualised rate of return that takes into account all payments. It also equates the present value of future payments to the initial investment.
+
+$$
+P=\sum_{i=1}^{n}\frac{a_i}{(1+r)^{t_i}}
+$$
+
+$$
+f(r)=-P+\sum_{i=1}^{n}a_i(1+r)^{-t_i}=0
+$$
+
 ## Theory Summary
 
 ## My Worked Example
