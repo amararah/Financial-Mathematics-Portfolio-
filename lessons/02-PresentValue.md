@@ -229,4 +229,14 @@ By comparing the present values of the pay packages, determine which company off
 
 ## Spreadsheet
 
+### Sanji's Restaurant – Perpetuity Valuation
+
+![Perpetuity Spreadsheet](../images/week2-perpetuity.png)
+
+[Download Excel Spreadsheet](../images/week2-perpetuity.xlsx)
+
+### Explanation
+
+This spreadsheet calculates the present value of Sanjis income depending on future interest rates. Sanjis annual income is the same but the interest rate increases, this means future payments are discounted more heavily at higher interest rates. Were modelling a perpetuity so his income is assumed to remain the same indefinitely.
+
 [Back to Home](../)
