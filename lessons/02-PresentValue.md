@@ -233,7 +233,7 @@ By comparing the present values of the pay packages, determine which company off
 
 ![Perpetuity Spreadsheet](../images/week2-perpetuity.png)
 
-[Download Excel Spreadsheet](../images/week2-perpetuity.xlsx)
+[Download Excel Spreadsheet](../spreadsheets/week2-perpetuity.xlsx)
 
 ### Explanation
 
