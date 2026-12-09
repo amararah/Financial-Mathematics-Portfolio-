@@ -144,27 +144,20 @@ $$
 
 | Symbol | Meaning |
 |---|---|
-| $a$ | Cash-flow stream or fixed annual payment in a perpetuity |
-| $a_i$ | Amount paid at the end of period $i$ |
-| $i$ | Index of the payment |
-| $n$ | Number of payments in a cash-flow stream or compounding intervals per year |
+| $a$ | Cash-flow stream or perpetuity payment |
+| $a_i$ | Payment in period $i$ |
+| $n$ | Number of payments or compounding intervals per year |
 | $r$ | Interest rate |
 | $r_{\text{eff}}$ | Effective interest rate |
-| $V$ | Value of a future payment |
-| $PV(V)$ | Present value of a future payment |
-| $PV(a)$ | Present value of a cash-flow stream |
-| $D(T)$ | Discount factor for $T$ years |
+| $V$ | Future payment |
+| $PV$ | Present value |
+| $D(T)$ | Discount factor |
 | $T$ | Time in years |
-| $t_i$ | Time at which payment $a_i$ occurs |
-| $r(t)$ | Instantaneous interest rate at time $t$ |
-| $\bar{r}(T)$ | Average instantaneous interest rate over $T$ years |
-| $P$ | Principal (initial investment) |
-| $P_{\text{final}}$ | Return on the investment |
+| $t_i$ | Time of payment $a_i$ |
+| $P$ | Principal |
+| $P_{\text{final}}$ | Return on investment |
 | $R$ | Rate of return |
-| $P_{\text{final}}-P$ | Profit on the investment |
-| $r=R/T$ | Annualised rate of return |
-| $r=(1+R)^{1/T}-1$ | Equivalent effective interest rate |
-| $r$ satisfying $f(r)=0$ | Internal rate of return (IRR) |
+| $f(r)$ | Function used to determine IRR |
 
 ## My Worked Example
 
