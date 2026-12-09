@@ -189,6 +189,44 @@ e) Determine whether Nami should proceed with the investment, justifying your an
 
 ## Solved Exercises
 
+### Exercise 1 — Internal Rate of Return
+
+Calculate the internal rate of return of an investment that, for an initial £1,000, gives payments of £500 at the end of the second year and £750 at the end of the fourth year.
+
+**Remark:** In general you cannot find the IRR with a closed formula, but in this case you can.
+
+**My Solution:**
+
+![Page 1](../images/week2-tutorial-1.png)
+
+![Page 2](../images/week2-tutorial-2.png)
+
+![Page 3](../images/week2-tutorial-3.png)
+
+![Page 4](../images/week2-tutorial-4.png)
+
+---
+
+### Exercise 2 — Comparing Present Values
+
+After graduation you have two job offers, both for a fixed term of 3 years:
+
+- **Company A** offers you a salary of £65,000 at the end of the first year, £75,000 at the end of the second year, and £115,000 at the end of your final year.
+
+- **Company B** offers you a signing bonus of £15,000 when you start the job, and then a constant salary of £79,000 at the end of each of the three years.
+
+By comparing the present values of the pay packages, determine which company offers the better deal if the interest rate is 3.75% and is compounded
+
+(i) annually,
+
+(ii) continuously.
+
+**My Solution:**
+
+![Page 1](../images/week2-tutorial-5.png)
+
+![Page 2](../images/week2-tutorial-6.png)
+
 ## Spreadsheet
 
 [Back to Home](../)
