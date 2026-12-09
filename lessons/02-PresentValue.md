@@ -142,6 +142,25 @@ $$
 
 ## My Worked Example
 
+Nami and Usopp from One Piece are considering investing 600,000 berries in upgrades to the Going Merry ship to reduce future maintenance costs so Usopp can focus on being a lying bum. Nami expects the investment to generate savings over four years, with an annual interest rate of 5%. The savings are calculated at the end of every year.
+
+| Year | Expected savings (berries) |
+|------|---------------------------:|
+| 1    | 70,000                     |
+| 2    | 120,000                    |
+| 3    | 220,000                    |
+| 4    | 330,000                    |
+
+a) Calculate the present value of the future cash-flow stream.
+
+b) Calculate the total return, profit and rate of return.
+
+c) Calculate the annualised rate of return.
+
+d) Calculate the internal rate of return (IRR).
+
+e) Determine whether Nami should proceed with the investment, justifying your answer.
+
 ## Solved Exercises
 
 ## Spreadsheet
