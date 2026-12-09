@@ -4,6 +4,8 @@ title: "Week 2 – Present Value"
 
 # Week 2 – Present Value
 
+## Theory Summary
+
 ### Cash-flow Streams
 
 Cash-flow Stream is a sequence of payments which are specified by their amount and transaction time.
@@ -137,8 +139,6 @@ $$
 $$
 f(r)=-P+\sum_{i=1}^{n}a_i(1+r)^{-t_i}=0
 $$
-
-## Theory Summary
 
 ## My Worked Example
 
