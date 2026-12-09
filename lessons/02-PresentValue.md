@@ -140,6 +140,35 @@ $$
 f(r)=-P+\sum_{i=1}^{n}a_i(1+r)^{-t_i}=0
 $$
 
+### Meaning of Symbols
+
+| Symbol | Meaning |
+|---|---|
+| $a$ | Cash-flow stream or fixed annual payment in a perpetuity |
+| $a_i$ | Amount paid at the end of period $i$ |
+| $i$ | Index of the payment |
+| $n$ | Number of payments in a cash-flow stream or compounding intervals per year |
+| $r$ | Interest rate |
+| $r_{\text{eff}}$ | Effective interest rate |
+| $V$ | Value of a future payment |
+| $PV(V)$ | Present value of a future payment |
+| $PV(a)$ | Present value of a cash-flow stream |
+| $D(T)$ | Discount factor for $T$ years |
+| $T$ | Time in years |
+| $t_i$ | Time at which payment $a_i$ occurs |
+| $r(t)$ | Instantaneous interest rate at time $t$ |
+| $\bar{r}(T)$ | Average instantaneous interest rate over $T$ years |
+| $P$ | Principal (initial investment) |
+| $P_{\text{final}}$ | Return on the investment |
+| $R$ | Rate of return |
+| $P_{\text{final}}-P$ | Profit on the investment |
+| $r=R/T$ | Annualised rate of return |
+| $r=(1+R)^{1/T}-1$ | Equivalent effective interest rate |
+| $f(r)$ | Function used to calculate the internal rate of return |
+| $r$ satisfying $f(r)=0$ | Internal rate of return (IRR) |
+| $\sum$ | Summation |
+| $\infty$ | Infinity |
+
 ## My Worked Example
 
 Nami and Usopp from One Piece are considering investing 600,000 berries in upgrades to the Going Merry ship to reduce future maintenance costs so Usopp can focus on being a lying bum. Nami expects the investment to generate savings over four years, with an annual interest rate of 5%. The savings are calculated at the end of every year.
