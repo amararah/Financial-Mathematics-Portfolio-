@@ -4,6 +4,7 @@ title: "Week 2 – Present Value"
 
 # Week 2 – Present Value
 
+## Theory Summary
 
 ## My Worked Example
 
@@ -12,4 +13,3 @@ title: "Week 2 – Present Value"
 ## Spreadsheet
 
 [Back to Home](../)
-
