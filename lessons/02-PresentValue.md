@@ -161,7 +161,7 @@ $$
 
 ## My Worked Example
 
-Nami and Usopp from One Piece are considering investing 600,000 berries in upgrades to the Going Merry ship to reduce future maintenance costs so Usopp can focus on being a lying bum. Nami expects the investment to generate savings over four years, with an annual interest rate of 5%. The savings are calculated at the end of every year.
+Nami and Usopp from One Piece are considering investing 600,000 berries in upgrades to the Going Merry ship to reduce future maintenance costs so Usopp can focus on being a useless bum. Nami expects the investment to generate savings over four years, with an annual interest rate of 5%. The savings are calculated at the end of every year.
 
 | Year | Expected savings (berries) |
 |------|---------------------------:|
