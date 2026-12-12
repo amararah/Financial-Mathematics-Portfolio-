@@ -200,3 +200,11 @@ Take the same random interest rate as in Exercise 1, and treat it as a continuou
 ![Tutorial Solutions Part 2](../images/week5-tutorial-2.png)
 
 ## Spreadsheet
+
+[Download Excel Spreadsheet](../spreadsheets/week5-stochastic-rates.xlsx)
+
+The spreadsheet calculates the fixed and varying model means and the differences between them. It also calculates the value of the mean, variance and standard deviation at maturity.
+
+The fixed model has a higher expected accumulated value after ten years by £298.86. The graph shows that for smaller durations the two models have very similar expected accumulated values but for longer periods there are more significant differences due to how the two models account for uncertainty in interest rates.
+
+---
