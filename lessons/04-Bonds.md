@@ -4,8 +4,6 @@
 
 ## Summary
 
-## Theory Summary
-
 ### Bonds
 
 A Bond is an example of a fixed income security or debt which can be traded as their cash flow is fixed or predetermined but the present value of the fixed income security may fluctuate since their value depends on the interest rate at the time.
