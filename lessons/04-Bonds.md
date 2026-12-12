@@ -139,6 +139,28 @@ $$
 
 ## My example
 
+### Survey Corps Bonds Example
+
+Erwin Smith from Attack on Titan wants to raise capital to fund new equipment for the Survey Corps. He issues bonds with a principal value of 10,000 coins, an annual coupon rate of 6% and a maturity of 4 years. The current annual effective interest rate is 4% and the issue price of each bond is 10,500 coins. The bonds are redeemable at par and paid annually.
+
+a) Calculate the annual coupon payment and the final redemption payment.
+
+b)Calculate the present value of the bond at the prevailing interest rate of 4%.
+
+c) Using the no arbitrage principle, determine whether Erwin's bond is fairly priced, overpriced or underpriced.
+
+d) Calculate the bond yield given the issue price of 10,500 coins.
+
+e) By comparing the bond yield with the current interest rate, determine whether investing in Erwin's bond is worthwhile.
+
+### Solution
+
+![Worked Example Part 1](../images/week4-example-1.png)
+
+![Worked Example Part 2](../images/week4-example-2.png)
+
+![Worked Example Part 3](../images/week4-example-3.png)
+
 ---
 
 ## Solved exercises
