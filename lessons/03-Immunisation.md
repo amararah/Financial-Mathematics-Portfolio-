@@ -105,6 +105,7 @@ $$
 Rimuru from the Time I was reincarnated as a slime wants to protect his kingdom against interest rate fluctuations. He expects to receive 200,000 gold coins from magic crystal sales in one year and 545,000 gold coins from potion sales in five years.
 
 However he has infrastructure costs due in 3 years. Assuming a continuously compounded interest rate of 3%, he wants to see if Redington immunisation can be achieved.
+
 ---
 
 ## Solved Exercises
