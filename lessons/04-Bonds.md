@@ -194,8 +194,6 @@ Calculate the no-arbitrage price of a 2-year bond with face-value £500,000, sem
 
 ## Spreadsheet
 
-### Download the Excel Spreadsheet
-
 [Download Excel Spreadsheet](./week4-bonds.xlsx)
 
 The spreadsheet calculates present value, discount factors, cash flow, fair bond price, net present value and the bond yield. 
