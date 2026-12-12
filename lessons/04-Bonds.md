@@ -172,3 +172,7 @@ e) By comparing the bond yield with the current interest rate, determine whether
 ---
 
 ## Spreadsheet
+
+### Download the Excel Spreadsheet
+
+[Download Bond Pricing and Yield Analysis](./week4-bonds.xlsx)
