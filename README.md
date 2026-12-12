@@ -44,7 +44,7 @@ module MTH6154 Financial Mathematics I.
     <h3>Stochastic Interest Rates</h3>
     <p>Random interest rates and financial modelling.</p>
     <a href="lessons/05-StochasticIR.html">View lesson</a>
-    <a href="spreadsheets/05-StochasticIR.xlsx" download>Download Excel</a>
+    <a href="spreadsheets/week5-stochastic-rates.xlsx" download>Download Excel</a>
   </div>
 
   <div class="project-card">
@@ -62,7 +62,7 @@ module MTH6154 Financial Mathematics I.
 | 2 | Present value | [notes](lessons/02-PresentValue.md) | [xlsx](spreadsheets/week2-perpetuity.xlsx) |
 | 3 | Immunisation | [notes](lessons/03-Immunisation.md) | [xlsx](spreadsheets/week3-immunisation.xlsx) |
 | 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/week4-bonds.xlsx) |
-| 5 | Stochastic interest rates | | |
+| 5 | Stochastic interest rates | [notes](lessons/05-StochasticIR.md) | [xlsx](spreadsheets/week5-stochastic-rates.xlsx) |
 | 6 | Equities and derivatives | | |
 | 8 | The arbitrage theorem | | |
 | 9 | One-period binomial model | | |
