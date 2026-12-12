@@ -105,8 +105,6 @@ $$
 
 ### Forward Rate and Forward Rate Agreement (FRA)
 
-[Define the forward rate as the interest rate agreed today for borrowing or lending between two future dates.]
-
 A forward rate agreement is a contract where the party agrees to place a principal value in a deposit or loan at time n1 for an effective interest rate of f and the deposit or loan will expire at time n2.
 
 $$
