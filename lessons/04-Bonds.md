@@ -137,7 +137,7 @@ $$
 
 ---
 
-## My example
+## My Worked example
 
 ### Survey Corps Bonds Example
 
