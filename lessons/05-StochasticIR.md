@@ -126,7 +126,7 @@ $$
 
 ---
 
-## My example
+## My Worked example
 
 ## Solved exercises
 
