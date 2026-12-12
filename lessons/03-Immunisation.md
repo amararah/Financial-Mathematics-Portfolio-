@@ -141,6 +141,18 @@ c) Calculate the convexity of the assets and liabilities. Determine whether the 
 
 [Download Excel Spreadsheet](../spreadsheets/week3-immunisation.xlsx)
 
+### Spreadsheet Explanation
+
+The spreadsheet automatically calculates if redington Immunisation has been met or not, duration, convexity and present value. It also shows the net present values sensitivity to interest rates.
+
+Redington immunisation is achieved at 5% because that is when all three conditions are satisfied;
+
+- Equal present values of £53,037.10.
+- Equal durations of 3.32 years.
+- Asset convexity (15.46) exceeds liability convexity (11.91).
+
+The graph has a U shape because the NPV reaches it minimum value of zero at 5%. This shows the asset’s convexity is greater than the liability’s convexity. Small fluctuaitons in the interest rates result in a positive net present value in this model. So this shows protection against those small IR fluctuations.
+
 ---
 
 [← Back to Home](../)
