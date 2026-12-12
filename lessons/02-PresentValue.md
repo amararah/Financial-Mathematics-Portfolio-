@@ -4,7 +4,7 @@ title: "Week 2 – Present Value"
 
 # Week 2 – Present Value
 
-## Theory Summary
+## Summary
 
 ### Cash-flow Streams
 
