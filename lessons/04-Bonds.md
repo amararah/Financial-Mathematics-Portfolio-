@@ -188,6 +188,7 @@ Calculate the no-arbitrage price of a 2-year bond with face-value £500,000, sem
 **Solution:**
 
 ![Exercise 7 Solution](../images/week4-tutorial-2.png)
+![Exercise 7 Solution Continued](../images/week4-tutorial-3.png)
 
 ---
 
