@@ -1,1 +1,112 @@
+## Theory Summary
 
+### Immunisation
+
+Immunisation is when a company which expects to receive payments in the future structures its cash flow in ways to reduce risk. This is done by manipulating cash flow streams to reduce exposure to fluctuations in the interest rate.
+
+### Effective Duration
+
+Effective duration measures how rapidly present value decreases with the interest rate by considering derivatives of present value.
+
+$$
+\nu=-\frac{V'(r)}{V(r)}
+$$
+
+### Duration
+
+Duration can be considered the weighted average of the times where the present value of the payments are the weights. It only applies to positive payments.
+
+$$
+\tau=\frac{\sum_{i=1}^{m}t_iC_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
+### Convexity
+
+Convexity measures the weighted average of the squared payment times under continuous compounding, the weights are the present values of the payments and this only applies to positive payments.
+
+$$
+c=\frac{V''(r)}{V(r)}
+$$
+
+Under continuous compounding:
+
+$$
+c=\frac{\sum_{i=1}^{m}t_i^2C_iD(t_i)}
+{\sum_{i=1}^{m}C_iD(t_i)}
+$$
+
+### Redington Immunisation
+
+Redington Immunisation is a sequence of three conditions that assets and liabilities need to satisfy to reduce the exposure to fluctuating interest rates. It protects against small changes in the interest rates.
+
+#### Zero Order Immunisation
+
+The present value of assets is equal to the present value of liabilities. It can only be achieved if the chosen interest rate is = r0
+
+$$
+V_A(r_0)=V_L(r_0)
+$$
+
+#### First Order Immunisation
+
+This needs zero order immunisation and equal effective durations of the assets and liabilities.
+Therefore the present values respond to small changes in the interest rates, to first order differentiation.
+
+$$
+\nu_A=\nu_L
+$$
+
+#### Convexity Condition
+
+The Convexity of the assets must be bigger than or equal to the Convexity of the liabilities. This is so small changes in the interest rates don’t cause major issues to a firms position, to second order differentiation.
+
+$$
+c_A\geq c_L
+$$
+
+### Continuous vs Annual Compounding
+
+For continuous compounding effective duration and duration are exactly the same.
+
+$$
+\nu=\tau
+$$
+
+Under annual compounding effective duration is smaller than duration when the interest rate is positive as effective duration is divided by 1+r.
+
+$$
+\nu=\frac{\tau}{1+r}
+$$
+
+### Meaning of Symbols
+
+| Symbol | Meaning |
+|---|---|
+| $V(r)$ | Present value at interest rate $r$ |
+| $V'(r)$ | First derivative of present value |
+| $V''(r)$ | Second derivative of present value |
+| $\nu$ | Effective duration |
+| $\tau$ | Duration |
+| $c$ | Convexity |
+| $C_i$ | Cash payment at time $t_i$ |
+| $D(t_i)$ | Discount factor |
+| $m$ | Number of payments |
+| $r_0$ | Chosen interest rate |
+| $A$ | Assets |
+| $L$ | Liabilities |
+---
+
+## My Worked Example
+
+---
+
+## Solved Exercises
+
+---
+
+## Spreadsheet
+
+---
+
+[← Back to Home](../)
