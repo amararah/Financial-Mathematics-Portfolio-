@@ -60,9 +60,9 @@ A European option gives the owner the right to buy or sell the asset at the stri
 
 An American option gives the owner the right to buy or sell the underlying asset at the strike price any time up to and at the maturity.
 
-### In-the-money and Out-of-the-money
+### In the money and Out of the money
 
-A European call option is in-the-money when the market price at maturity is higher than the strike price.
+A European call option is in the money when the market price at maturity is higher than the strike price.
 
 $$
 S(T)>K
@@ -90,7 +90,7 @@ $$
 \mathrm{Payoff}(S(T))=(K-S(T))^+
 $$
 
-### Put-call Parity
+### Put call Parity
 
 Put call parity establishes a relationship between the prices of European call and put options with the same underlying asset, strike price and maturity date.
 
