@@ -106,6 +106,19 @@ Rimuru from the Time I was reincarnated as a slime wants to protect his kingdom 
 
 However he has infrastructure costs due in 3 years. Assuming a continuously compounded interest rate of 3%, he wants to see if Redington immunisation can be achieved.
 
+a) Calculate the present value of Rimuru's assets. Hence, determine the infrastructure costs required in year 3 to satisfy zero-order immunisation.
+
+b) Calculate the effective duration of the assets and liabilities. Determine whether first-order immunisation is satisfied.
+
+c) Calculate the convexity of the assets and liabilities. Determine whether the convexity condition is satisfied and conclude whether Rimuru has achieved Redington immunisation.
+
+![Worked Example Part 1](../images/week3-example-1.png)
+
+![Worked Example Part 2](../images/week3-example-2.png)
+
+![Worked Example Part 3](../images/week3-example-3.png)
+
+
 ---
 
 ## Solved Exercises
