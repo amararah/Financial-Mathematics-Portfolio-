@@ -63,7 +63,7 @@ A larger variance means there is more uncertainty in the final value of the inve
 Under the varying interest rate model with i.i.d. interest rates:
 
 $$
-\operatorname{Var}(PS_n) = P^2\left[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right]
+\mathrm{Var}(PS_n) = P^2\left[((1+\mu)^2+\sigma^2)^n-(1+\mu)^{2n}\right]
 $$
 
 ### Growth of Regular Deposits
@@ -89,7 +89,7 @@ $$
 A random variable is log-normally distributed if its natural logarithm is normally distributed.
 
 $$
-Y \sim \operatorname{LogNormal}(\mu,\sigma^2)
+Y \sim \mathrm{LogNormal}(\mu,\sigma^2)
 $$
 
 $$
@@ -101,12 +101,11 @@ The log-normal model allows us to calculate the distribution of the accumulated 
 If the accumulation factors are i.i.d. and log-normally distributed:
 
 $$
-1+R_i \sim \operatorname{LogNormal}(\mu,\sigma^2)
+1+R_i \sim \mathrm{LogNormal}(\mu,\sigma^2)
 $$
 
 $$
-S_n = \prod_{i=0}^{n-1}(1+R_i)
-\sim \operatorname{LogNormal}(n\mu,n\sigma^2)
+S_n = \prod_{i=0}^{n-1}(1+R_i) \sim \mathrm{LogNormal}(n\mu,n\sigma^2)
 $$
 
 ### Meaning of Symbols
@@ -124,7 +123,6 @@ $$
 | $A_n$ | Accumulated value of regular deposits at time $n$ |
 | $P_{n-1}$ | Additional deposit at time $n-1$ |
 
-For the log-normal model, $\mu$ and $\sigma^2$ represent the mean and variance of $\ln(1+R_i)$ respectively.
 
 ---
 
