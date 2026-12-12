@@ -82,19 +82,22 @@ $$
 ### Meaning of Symbols
 
 | Symbol | Meaning |
-|---|---|
-| $V(r)$ | Present value at interest rate $r$ |
-| $V'(r)$ | First derivative of present value |
-| $V''(r)$ | Second derivative of present value |
+| --- | --- |
 | $\nu$ | Effective duration |
 | $\tau$ | Duration |
 | $c$ | Convexity |
-| $C_i$ | Cash payment at time $t_i$ |
+| $V(r)$ | Present value |
+| $V'(r)$ | First derivative of present value |
+| $V''(r)$ | Second derivative of present value |
+| $C_i$ | Cash payment |
+| $t_i$ | Payment time |
 | $D(t_i)$ | Discount factor |
 | $m$ | Number of payments |
+| $r$ | Interest rate |
 | $r_0$ | Chosen interest rate |
 | $A$ | Assets |
 | $L$ | Liabilities |
+
 ---
 
 ## My Worked Example
