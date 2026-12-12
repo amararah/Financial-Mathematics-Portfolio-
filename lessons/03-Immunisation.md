@@ -166,8 +166,6 @@ of the following cash-flow streams:
 
 [Download Excel Spreadsheet](../spreadsheets/week3-immunisation.xlsx)
 
-### Spreadsheet Explanation
-
 The spreadsheet automatically calculates if redington Immunisation has been met or not, duration, convexity and present value. It also shows the net present values sensitivity to interest rates.
 
 Redington immunisation is achieved at 5% because that is when all three conditions are satisfied;
