@@ -128,6 +128,42 @@ $$
 
 ## My Worked example
 
+### Gintoki's Rent Savings Fund
+
+Gintoki from Gintama has decided to stop being a bum and become financially responsible in order for Otose to stop nagging him about rent. He deposits ¥100,000 into a savings account to help cover future rent payments.
+
+The annual interest rate is uncertain and follows the probability distribution below:
+
+| Interest rate | Probability |
+| --- | --- |
+| 2% | 0.25 |
+| 4% | 0.50 |
+| 6% | 0.25 |
+
+Gintoki wants to leave the money in the bank for three years.
+
+**a)** Calculate the expected interest rate and its variance.
+
+**b)** Assuming the interest rate is fixed throughout the three years, calculate the expected accumulated value of his savings.
+
+**c)** Assuming the interest rates vary every year and are i.i.d., calculate the expected accumulated value of his savings.
+
+**d)** Calculate the variance and standard deviation of the accumulated value under the varying interest rate model.
+
+**e)** Compare the expected accumulated values under both models.
+
+### Solution
+
+![Worked Example Part 1](../images/week5-example-1.png)
+
+![Worked Example Part 2](../images/week5-example-2.png)
+
+![Worked Example Part 3](../images/week5-example-3.png)
+
+![Worked Example Part 4](../images/week5-example-4.png)
+
+---
+
 ## Solved exercises
 
 ### Exercise 1
