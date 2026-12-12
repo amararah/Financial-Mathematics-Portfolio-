@@ -139,6 +139,8 @@ c) Calculate the convexity of the assets and liabilities. Determine whether the 
 
 ## Spreadsheet
 
+[Download Excel Spreadsheet](../spreadsheets/week3-immunisation.xlsx)
+
 ---
 
 [← Back to Home](../)
