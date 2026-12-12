@@ -127,9 +127,38 @@ c) Calculate the convexity of the assets and liabilities. Determine whether the 
 
 ## Solved Exercises
 
+## Solved exercises
+
+### Exercise 1
+
+Find the duration of a perpetuity. Before any calculation, try to guess intuitively what happens to the duration if the interest rate is very large or very small.
+
+---
+
 ![Tutorial Solution 1](../images/week3-tutorial-1.png)
 
 ![Tutorial Solution 2](../images/week3-tutorial-2.png)
+
+## Solved exercises
+
+### Exercise 2
+
+Suppose the nominal interest rate is 4% and is continuously compounded. Compute the:
+
+- Present value
+- Duration
+- Effective duration
+- Convexity
+
+of the following cash-flow streams:
+
+**(a)** An investment that pays you £1,000 at the end of year 2 and £500 at the end of year 3.
+
+**(b)** A liability that requires you to pay £1,500 at the end of years 3 and 4.
+
+**Solution:**
+
+---
 
 ![Tutorial Solution 3](../images/week3-tutorial-3.png)
 
