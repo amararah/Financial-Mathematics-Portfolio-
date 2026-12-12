@@ -1,5 +1,5 @@
 ---
-title: "Week 2 – Present Value"
+# 2. Present Value
 ---
 
 # Week 2 – Present Value
