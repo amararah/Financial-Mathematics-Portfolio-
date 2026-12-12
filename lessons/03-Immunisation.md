@@ -123,6 +123,14 @@ c) Calculate the convexity of the assets and liabilities. Determine whether the 
 
 ## Solved Exercises
 
+![Tutorial Solution 1](../images/week3-tutorial-1.png)
+
+![Tutorial Solution 2](../images/week3-tutorial-2.png)
+
+![Tutorial Solution 3](../images/week3-tutorial-3.png)
+
+![Tutorial Solution 4](../images/week3-tutorial-4.png)
+
 ---
 
 ## Spreadsheet
