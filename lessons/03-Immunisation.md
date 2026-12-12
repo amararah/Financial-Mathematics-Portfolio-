@@ -1,7 +1,7 @@
 ---
 title: "Week 3 – Immunisation"
 ---
-## Theory Summary
+## Summary
 
 ### Immunisation
 
