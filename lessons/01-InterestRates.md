@@ -93,7 +93,7 @@ $$
 | $r(t)$ | Instantaneous interest rate |
 | $\bar{r}(t)$ | Yield curve |
 
-### Continuous Compounding and Inflation Example
+### My Worked Example
 
 - Initial Principal $P$: £24,000
 - Nominal Interest rate $r$: 3%
