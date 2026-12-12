@@ -133,9 +133,7 @@ $$
 | $r_T$ | Nominal rate for maturity $T$ |
 | $s_T$ | Spot rate |
 | $f_{n_1,n_2}$ | Forward rate |
-| $n_1$ | Start of forward agreement |
-| $n_2$ | End of forward agreement |
-| $P_A,P_B$ | Prices of financial instruments |
+
 
 ---
 
