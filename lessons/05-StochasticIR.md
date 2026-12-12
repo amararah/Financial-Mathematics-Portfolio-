@@ -168,6 +168,35 @@ Gintoki wants to leave the money in the bank for three years.
 
 ### Exercise 1
 
+The interest rate applicable in one year's time for a one year deposit is modelled by the random variable:
+
+| Interest rate | Probability |
+| --- | --- |
+| 3% | 0.3 |
+| 3.5% | 0.7 |
+
+You place a deposit of £$P$ in a year's time for one year. Find how much money you will have at the end of the deposit term, and its expected value, under each of the following conventions.
+
+**a)** $R$ is the continuously compounded rate, so that cash grows by a factor of $\exp(R)$.
+
+**b)** $R$ is the effective (spot) rate, so that cash grows by a factor of $1+R$.
+
 ### Exercise 2
+
+Take the same random interest rate as in Exercise 1, and treat it as a continuously compounded annual rate, so that over one year a deposit grows by the factor $\exp(R)$.
+
+**a)** Find the expected rate $\mathbb{E}(R)$.
+
+**b)** Find $\exp(\mathbb{E}(R))$, the growth factor of your deposit using the expected rate.
+
+**c)** Find $\mathbb{E}(\exp(R))$, the expected growth factor.
+
+**d)** Should $\mathbb{E}(\exp(R))$ not be the same as $\exp(\mathbb{E}(R))$?
+
+### Solutions
+
+![Tutorial Solutions Part 1](../images/week5-tutorial-1.png)
+
+![Tutorial Solutions Part 2](../images/week5-tutorial-2.png)
 
 ## Spreadsheet
