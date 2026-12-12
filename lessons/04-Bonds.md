@@ -153,8 +153,6 @@ d) Calculate the bond yield given the issue price of 10,500 coins.
 
 e) By comparing the bond yield with the current interest rate, determine whether investing in Erwin's bond is worthwhile.
 
-### Solution
-
 ![Worked Example Part 1](../images/week4-example-1.png)
 
 ![Worked Example Part 2](../images/week4-example-2.png)
