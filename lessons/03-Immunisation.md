@@ -127,8 +127,6 @@ c) Calculate the convexity of the assets and liabilities. Determine whether the 
 
 ## Solved Exercises
 
-## Solved exercises
-
 ### Exercise 1
 
 Find the duration of a perpetuity. Before any calculation, try to guess intuitively what happens to the duration if the interest rate is very large or very small.
@@ -138,8 +136,6 @@ Find the duration of a perpetuity. Before any calculation, try to guess intuitiv
 ![Tutorial Solution 1](../images/week3-tutorial-1.png)
 
 ![Tutorial Solution 2](../images/week3-tutorial-2.png)
-
-## Solved exercises
 
 ### Exercise 2
 
