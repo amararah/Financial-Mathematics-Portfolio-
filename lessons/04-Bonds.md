@@ -197,3 +197,7 @@ Calculate the no-arbitrage price of a 2-year bond with face-value £500,000, sem
 ### Download the Excel Spreadsheet
 
 [Download Excel Spreadsheet](./week4-bonds.xlsx)
+
+The spreadsheet calculates present value, discount factors, cash flow, fair bond price, net present value and the bond yield. 
+The bond is underpriced because its fair price is greater than the issue price. So youre paying less than what the future cash flows are worth today, giving you a positive NPV.
+The sensitivity graph shows the inverse relationship between interest rates and bond prices. It also demonstrates the risk from investing in bonds.
