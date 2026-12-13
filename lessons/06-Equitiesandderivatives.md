@@ -127,7 +127,7 @@ We assume there is no storge costs or income from holding the oil.
 
 **a)** Calculate the fair forward price of one barrel of oil.
 
-**b)** Calculate the European call and put option payoffs under three possible oil prices at maturity: $65, $85 and $110.
+**b)** Calculate the European call and put option payoffs under three possible oil prices at maturity: 65 USD, 85 USD and 110 USD.
 
 **c)** Using put-call parity, calculate the fair price of the European put option.
 
