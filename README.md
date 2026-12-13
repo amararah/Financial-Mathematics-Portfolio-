@@ -63,7 +63,7 @@ module MTH6154 Financial Mathematics I.
 | 3 | Immunisation | [notes](lessons/03-Immunisation.md) | [xlsx](spreadsheets/week3-immunisation.xlsx) |
 | 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/week4-bonds.xlsx) |
 | 5 | Stochastic interest rates | [notes](lessons/05-StochasticIR.md) | [xlsx](spreadsheets/week5-stochastic-rates.xlsx) |
-| 6 | Equities and derivatives | | |
+| 6 | Equities and derivatives | [notes](lessons/06-Equitiesandderivatives.md) | [xlsx](spreadsheets/06-equitiesandderivatives.xlsx) |
 | 8 | The arbitrage theorem | | |
 | 9 | One-period binomial model | | |
 | 10 | Multi-period binomial model | | |
