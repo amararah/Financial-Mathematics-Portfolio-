@@ -125,5 +125,15 @@ $$
 
 ## Spreadsheet
 
+[Download Excel Spreadsheet](../spreadsheets/06-equitiesandderivatives.xlsx)
+
+The spreadsheet calculates the discount factor, the fair forward price, the fair put option price and the payoffs.
+
+The call payoff increases as share price increases, on my spreadsheet the value starts to sit above 0 when the share price at maturity is above £110.
+
+The put payoff decreases as share price increases and when the share price reaches £110 it falls to zero and stays there.
+
+The forward contract can have a negative payoff unlike the others as it is an obligation not an option so the buyer must purchase the share at £110.52 causing a negative payoff if the share price at maturity is below £110.52.
+
 
 
