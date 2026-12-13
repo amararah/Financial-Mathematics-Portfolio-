@@ -71,4 +71,4 @@ module MTH6154 Financial Mathematics I.
 
 ## AI use
 
-ChatGPT used for planning and structure as well as checking feasibility of examples.
+ChatGPT used for planning and structure as well as checking feasibility of examples. ChatGPT used for help on spreadsheets and explaining excel functions. 
