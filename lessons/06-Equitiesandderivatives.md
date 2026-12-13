@@ -119,7 +119,9 @@ $$
 
 ### Speedwagon's Oil Investment
 
-Speedwagon from Jojo's Bizarre Adventure wants to protect the Speedwagon Foundation against fluctuations in oil prices. With the current price of oil at $80 a barrel, he is considering entering a forward contract and purchasing European options with a strike price of $85 per barrel and a maturity of one year. The continuously compounded interest rate is 4% and the call option costs $8.
+Speedwagon from Jojo's Bizarre Adventure wants to protect the Speedwagon Foundation against fluctuations in oil prices. With the current price of oil at 80 USD a barrel, he is considering entering a forward contract and purchasing European options with a strike price of 85 USD per barrel and a maturity of one year. The continuously compounded interest rate is 4% and the call option costs 8 USD.
+
+We assume there are no storage costs or income from holding the oil.
 
 We assume there is no storge costs or income from holding the oil.
 
