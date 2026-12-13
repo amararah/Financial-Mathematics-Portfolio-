@@ -117,6 +117,24 @@ $$
 
 ## My Worked example
 
+### Speedwagon's Oil Investment
+
+Speedwagon from Jojo's Bizarre Adventure wants to protect the Speedwagon Foundation against fluctuations in oil prices. With the current price of oil at $80 a barrel, he is considering entering a forward contract and purchasing European options with a strike price of $85 per barrel and a maturity of one year. The continuously compounded interest rate is 4% and the call option costs $8.
+
+We assume there is no storge costs or income from holding the oil.
+
+**a)** Calculate the fair forward price of one barrel of oil.
+
+**b)** Calculate the European call and put option payoffs under three possible oil prices at maturity: $65, $85 and $110.
+
+**c)** Using put-call parity, calculate the fair price of the European put option.
+
+**d)** Explain how Speedwagon could use a call option to hedge against rising oil prices.
+
+![Speedwagon Worked Example Page 1](../images/week6-example-1.png)
+
+![Speedwagon Worked Example Page 2](../images/week6-example-2.png)
+
 ## Solved exercises
 
 ### Exercise 1
