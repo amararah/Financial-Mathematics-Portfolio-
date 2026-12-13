@@ -137,9 +137,19 @@ We assume there is no storge costs or income from holding the oil.
 
 ## Solved exercises
 
-### Exercise 1
+### Exercise 3
 
-### Exercise 2
+Write down an expression of put-call parity if interest is continuously-compounded.
+
+### Exercise 4
+
+Suppose that a stock is currently trading at £12, and that the current prices for European call and put options on a stock with maturity $T=10$ and strike $K=30$ are equal to £12.50 and £14.50 respectively.
+
+Assuming that interest is continuously-compounded, use put-call parity to deduce the current interest rate.
+
+### Solutions
+
+![Tutorial Exercises 3 and 4](../images/week6-tutorial-1.png)
 
 ## Spreadsheet
 
